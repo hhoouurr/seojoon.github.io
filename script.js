@@ -1,7 +1,7 @@
 const images = {
-  korean: "assets/images/korean.jpg",
-  english: "assets/images/english.jpg",
-  japanese: "assets/images/japanese.jpg"
+  korean: "assets/images/korean.png",
+  english: "assets/images/english.png",
+  japanese: "assets/images/japanese.png"
 };
 
 // 이미지 미리 불러오기
