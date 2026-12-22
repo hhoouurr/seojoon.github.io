@@ -18,7 +18,7 @@ const images = {
 };
 
 // 최초 화면 설정
-let currentVersion = "v01";
+let currentVersion = "v02";
 let currentLanguage = "korean";
 
 // 로딩 최소 시간 (3초)
@@ -48,7 +48,7 @@ async function initialize() {
 
   try {
     // 최초 한국어 V01 이미지 준비
-    await loadImage(images.v01.korean);
+    await loadImage(images.v02.korean);
 
     // 최소 3초 로딩 유지
     const elapsed = Date.now() - startTime;
