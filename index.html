@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -18,22 +19,43 @@
   <!-- 메인 화면 -->
   <main id="main" class="hidden">
 
+    <!-- 버전 선택 -->
+    <header class="version-menu">
+      <button class="version-button active"
+              data-version="v01"
+              onclick="changeVersion('v01')">
+        V01
+      </button>
+
+      <button class="version-button"
+              data-version="v02"
+              onclick="changeVersion('v02')">
+        V02
+      </button>
+    </header>
+
+    <!-- 공약표 이미지 -->
     <div class="image-container">
-      <img id="poster" src="assets/images/korean.jpg" alt="공약표">
+      <img id="poster"
+           src="assets/images/korean.png"
+           alt="공약표">
     </div>
 
     <!-- 언어 선택 -->
     <div class="language-menu">
+
       <div id="language-options" class="language-options">
         <button onclick="changeLanguage('korean')">한국어</button>
         <button onclick="changeLanguage('english')">English</button>
         <button onclick="changeLanguage('japanese')">日本語</button>
       </div>
 
-      <button id="language-toggle" class="language-toggle"
-        onclick="toggleLanguage()">
+      <button id="language-toggle"
+              class="language-toggle"
+              onclick="toggleLanguage()">
         LANG
       </button>
+
     </div>
 
   </main>
