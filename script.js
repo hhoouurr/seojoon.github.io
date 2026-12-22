@@ -11,9 +11,9 @@ const images = {
   },
 
   v02: {
-    korean: "assets/images/korean-v02.png",
-    english: "assets/images/english-v02.png",
-    japanese: "assets/images/japanese-v02.png"
+    korean: "assets/images/korean_v02.png",
+    english: "assets/images/english_v02.png",
+    japanese: "assets/images/japanese_v02.png"
   }
 };
 
